@@ -1,12 +1,13 @@
 """Get today's stock selection results from multi-factor strategy."""
 
 import sys
+from pathlib import Path
 import pandas as pd
 import numpy as np
 from datetime import datetime, timedelta
 
 # Add the skill module to path
-sys.path.insert(0, r"C:\Users\Aima\skills\多因子选股策略\multi-factor")
+sys.path.insert(0, str(Path(__file__).resolve().parent / "multi-factor"))
 from example_signal_engine import SignalEngine
 import requests
 

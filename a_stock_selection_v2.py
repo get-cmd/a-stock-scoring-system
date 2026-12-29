@@ -1,6 +1,7 @@
 """A股多因子选股 - 简化版。"""
 
 import sys
+from pathlib import Path
 import pandas as pd
 import numpy as np
 from datetime import datetime, timedelta
@@ -8,7 +9,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # Add the skill module to path
-sys.path.insert(0, r"C:\Users\Aima\skills\多因子选股策略\multi-factor")
+sys.path.insert(0, str(Path(__file__).resolve().parent / "multi-factor"))
 from example_signal_engine import SignalEngine
 
 
